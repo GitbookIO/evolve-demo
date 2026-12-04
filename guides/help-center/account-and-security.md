@@ -7,13 +7,13 @@ description: Team access, SSO, audit logs, key management, and account-level sec
 
 ## How do I invite a team member?
 
-Open **Settings → Team → Invite member** in the dashboard. Enter their email and pick a role (Admin, Developer, Operator, Finance, or Viewer). They'll receive an email and join your account once they accept.
+Open **Settings → Team → Invite member** in the dashboard. Enter their email and pick a role (Admin, Developer, Operator, Finance, or Viewer). They'll receive an email and join your account once they accept. Hello world!
 
-You can change a member's role any time, and the change takes effect immediately.
+You can change a member's role any time, and the change takes effect immediately. This is an update
 
 ## What roles are available, and what can each one do?
 
-Five roles, each progressively more restricted:
+Five roles, each progressively more restricted: new
 
 | Role | Can do |
 | --- | --- |
