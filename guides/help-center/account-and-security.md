@@ -13,7 +13,7 @@ You can change a member's role any time, and the change takes effect immediately
 
 ## What roles are available, and what can each one do?
 
-Five roles, each progressively more restricted:
+Five roles, each progressively more restricted: new
 
 | Role | Can do |
 | --- | --- |
